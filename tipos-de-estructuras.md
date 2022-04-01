@@ -1,4 +1,4 @@
-# bienvenidos ami wiki de tipos de estructuras
+# bienvenidos ami wiki de tipos de estructuras artificiales.
 
 ##  que es una estructura.
 
